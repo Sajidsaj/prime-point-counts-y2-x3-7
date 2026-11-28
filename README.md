@@ -1,4 +1,5 @@
 # Prime point counts of y² = x³ + 7 over GF(p)
+[![DOI](https://zenodo.org/badge/github/1475820313.svg)](https://doi.org/10.5281/zenodo.24633896)
 
 Data, proofs and verification code for an integer sequence about the elliptic curve
 
