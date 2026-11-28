@@ -9,7 +9,7 @@ authors:
 version: 1.0.0
 date-released: 2026-11-28
 license: MIT
-# repository-code: "https://github.com/<username>/<repository>"   # add after creating the repository
+repository-code: "https://github.com/Sajidsaj/prime-point-counts-y2-x3-7"   # add after creating the repository
 abstract: >-
   For each prime p != 7 for which the elliptic curve y^2 = x^3 + 7 has a prime number of points over GF(p),
   the number of points is listed (5670 terms for p < 2*10^6). The repository contains the data, proofs of the
