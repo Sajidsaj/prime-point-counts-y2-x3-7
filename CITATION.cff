@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it as below."
+title: "Prime point counts of the elliptic curve y^2 = x^3 + 7 over GF(p): data, proofs and verification code"
+type: software
+authors:
+  - family-names: Hussain
+    given-names: Sajid Khan
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add your ORCID iD if you have one
+version: 1.0.0
+date-released: 2026-11-28
+license: MIT
+# repository-code: "https://github.com/<username>/<repository>"   # add after creating the repository
+abstract: >-
+  For each prime p != 7 for which the elliptic curve y^2 = x^3 + 7 has a prime number of points over GF(p),
+  the number of points is listed (5670 terms for p < 2*10^6). The repository contains the data, proofs of the
+  structural properties (terms are primes congruent to 1 mod 6, each value occurs at most twice, a criterion
+  for amicable pairs modulo 84) and independent verification code.
+keywords:
+  - integer sequences
+  - OEIS
+  - elliptic curves
+  - point counting
+  - complex multiplication
+  - amicable pairs
+  - anomalous primes
+references:
+  - type: article
+    authors:
+      - family-names: Silverman
+        given-names: Joseph H.
+      - family-names: Stange
+        given-names: Katherine E.
+    title: "Amicable pairs and aliquot cycles for elliptic curves"
+    journal: "Experimental Mathematics"
+    volume: 20
+    start: 329
+    end: 357
+    year: 2011
+    url: "https://arxiv.org/abs/0912.1831"
+  - type: book
+    authors:
+      - family-names: Ireland
+        given-names: Kenneth
+      - family-names: Rosen
+        given-names: Michael
+    title: "A Classical Introduction to Modern Number Theory"
+    edition: "2nd"
+    year: 1990
+    publisher:
+      name: "Springer-Verlag"
+    notes: "Graduate Texts in Mathematics 84"
